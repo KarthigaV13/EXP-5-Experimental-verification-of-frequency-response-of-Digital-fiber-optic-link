@@ -69,25 +69,32 @@ The photodiode converts the detected light into a photocurrent. With the aid of 
 
 ## BLOCK DIAGRAM
 
-*(Insert block diagram here)*
+<img width="984" height="583" alt="image" src="https://github.com/user-attachments/assets/f4b10c3b-a548-4df3-a95d-be1efd2dba42" />
+
 
 ---
 
 ## TABULATION  
 **Transmission through Digital Link**
 
-| Frequency (Hz) | Output Signal Amplitude (Vo) | Gain = Vo/Vi | Gain in dB |
-|----------------|------------------------------|--------------|------------|
-|                |                              |              |            |
+![WhatsApp Image 2026-03-31 at 12 51 47 PM (1)](https://github.com/user-attachments/assets/8323f827-992b-4250-8aad-5f75ccb4a5d0)
+
 
 ---
 
 ## MODEL GRAPH
 
-*(Insert model graph here)*
+<img width="540" height="276" alt="image" src="https://github.com/user-attachments/assets/adcc6ad6-348c-494e-b518-d3b844b66e0b" />
+
+---
+
+## GRAPH
+
+![WhatsApp Image 2026-03-31 at 12 43 05 PM (2)](https://github.com/user-attachments/assets/1ba02174-566c-4b42-9a0b-804313a40812)
+
 
 ---
 
 ## RESULT
 
-*(Summarize observations and conclusions here)*
+Thus, the relationship between input and received signal of a 600nm fiber optic cable using digital link is verified successfully.
